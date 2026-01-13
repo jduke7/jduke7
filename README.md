@@ -1,16 +1,16 @@
-## Hi there 👋
+**# A Little About Me**
 
-<!--
-**jduke7/jduke7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on real estate developments in storage and multifamily, while exploring new business ventures
 
-Here are some ideas to get you started:
+- 🌱 I’m currently learning large-scale real estate development and dabbling more in code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👯 I’m looking to collaborate on new business ideas and ventures
+
+- 🤔 I’m looking for help with networking and connecting with other builders and entrepreneurs
+
+- 💬 Ask me about finance, real estate, investing, and deal structuring
+
+- 📫 How to reach me: LinkedIn
+
+- ⚡ Fun fact: Big Brandon Sanderson fan — I named my youngest son Kaladin
+
